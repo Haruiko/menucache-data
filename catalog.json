@@ -2640,6 +2640,339 @@
           }
         }
       ]
+    },
+    {
+      "id": "communal-lipa-town-center",
+      "name": "Communal by Variables",
+      "cuisine": "Coffee & brunch",
+      "location": "Lipa Town Center",
+      "color": "#E1E6D5",
+      "menuSource": {
+        "url": "https://food.grab.com/ph/en/restaurant/communal-by-variables-lipa-town-center-delivery/2-C6DGA2VASGDJNN",
+        "checkedOn": "2026-12-24"
+      },
+      "priceSource": {
+        "url": "https://food.grab.com/ph/en/restaurant/communal-by-variables-lipa-town-center-delivery/2-C6DGA2VASGDJNN",
+        "checkedOn": "2026-12-24",
+        "label": "GrabFood delivery prices"
+      },
+      "menu": [
+        {
+          "id": "communal-philly-cheesesteak",
+          "name": "Philly Cheesesteak",
+          "category": "Sandwich",
+          "description": "Beef sirloin, bell peppers, caramelized onion and cheese sauce.",
+          "price": 400
+        },
+        {
+          "id": "communal-asian-chicken-bun",
+          "name": "Asian Chicken Bun",
+          "category": "Sandwich",
+          "description": "Crispy chicken with Indo-Japanese sauce and fries.",
+          "price": 345
+        },
+        {
+          "id": "communal-potato-madness",
+          "name": "Potato Madness",
+          "category": "All Day Brunch",
+          "description": "Herbed potatoes, sausage, tomatoes, eggs and sourdough.",
+          "price": 390
+        },
+        {
+          "id": "communal-aussie-omelette",
+          "name": "Aussie Omelette",
+          "category": "All Day Brunch",
+          "description": "Vegetable and cheese omelette, waffles, bacon and fruit.",
+          "price": 370
+        },
+        {
+          "id": "communal-barista-s-breakfast",
+          "name": "Barista's Breakfast",
+          "category": "All Day Brunch",
+          "description": "Hungarian sausage, beans, bacon, waffle and eggs.",
+          "price": 420
+        },
+        {
+          "id": "communal-french-toast",
+          "name": "French Toast",
+          "category": "Dessert Toast",
+          "description": "White bread with cinnamon custard.",
+          "price": 230
+        },
+        {
+          "id": "communal-banana-pb-j",
+          "name": "Banana PB & J",
+          "category": "Dessert Toast",
+          "description": "French toast with banana, peanut butter and strawberry purée.",
+          "price": 340
+        },
+        {
+          "id": "communal-pork-chop-grandmere",
+          "name": "Pork Chop Grandmere",
+          "category": "Rice Meals",
+          "description": "Pan-seared pork chop, gravy, potatoes and rice.",
+          "price": 360
+        },
+        {
+          "id": "communal-beef-mushroom-stir-fry",
+          "name": "Beef & Mushroom Stir-fry",
+          "category": "Rice Meals",
+          "description": "Beef and mushrooms with adobo rice and poached egg.",
+          "price": 390
+        },
+        {
+          "id": "communal-kecap-chicken",
+          "name": "Kecap Chicken",
+          "category": "Rice Meals",
+          "description": "Kecap manis-marinated chicken, garlic rice and fried egg.",
+          "price": 390
+        },
+        {
+          "id": "communal-salted-egg-shrimp-pasta-cream-based",
+          "name": "Salted Egg Shrimp Pasta (cream-based)",
+          "category": "Pasta",
+          "description": "Creamy shrimp pasta with salted egg yolk.",
+          "price": 425
+        },
+        {
+          "id": "communal-chicken-bacon-pasta-cream-based",
+          "name": "Chicken & Bacon Pasta (cream-based)",
+          "category": "Pasta",
+          "description": "Cream-based pasta with chicken and bacon.",
+          "price": 395
+        },
+        {
+          "id": "communal-cajun-chicken-pasta-cream-based",
+          "name": "Cajun Chicken Pasta (cream-based)",
+          "category": "Pasta",
+          "description": "Cream-based pasta with Cajun chicken.",
+          "price": 410
+        },
+        {
+          "id": "communal-americano",
+          "name": "Americano",
+          "category": "Classics (Unsweetened)",
+          "description": "Espresso and water.",
+          "price": 150
+        },
+        {
+          "id": "communal-latte",
+          "name": "Latte",
+          "category": "Classics (Unsweetened)",
+          "description": "",
+          "price": 190
+        },
+        {
+          "id": "communal-dark-mocha-flavored",
+          "name": "Dark Mocha Flavored",
+          "category": "Flavored",
+          "description": "Dark mocha.",
+          "price": 215
+        },
+        {
+          "id": "communal-caramel-flavored",
+          "name": "Caramel Flavored",
+          "category": "Flavored",
+          "description": "Caramel-flavored coffee.",
+          "price": 215
+        },
+        {
+          "id": "communal-shoyu-caramel",
+          "name": "Shoyu Caramel",
+          "category": "Signature Latte",
+          "description": "Caramel latte with shoyu.",
+          "price": 220
+        },
+        {
+          "id": "communal-french-toast-latte",
+          "name": "French Toast Latte",
+          "category": "Signature Latte",
+          "description": "Cinnamon latte.",
+          "price": 220
+        },
+        {
+          "id": "communal-kettle-korn-kape",
+          "name": "Kettle Korn Kape",
+          "category": "Signature Latte",
+          "description": "Caramelized popcorn-inspired coffee.",
+          "price": 220
+        },
+        {
+          "id": "communal-kinako-dark-mocha",
+          "name": "Kinako Dark Mocha",
+          "category": "Craft Mochas",
+          "description": "Dark chocolate and toasted soybean.",
+          "price": 240
+        },
+        {
+          "id": "communal-spiced-dark-mocha",
+          "name": "Spiced Dark Mocha",
+          "category": "Craft Mochas",
+          "description": "Dark chocolate, nutmeg, ginger and cinnamon.",
+          "price": 240
+        },
+        {
+          "id": "communal-pandan-white-mocha",
+          "name": "Pandan White Mocha",
+          "category": "Craft Mochas",
+          "description": "Pandan-infused white chocolate. Not currently orderable on Grab; confirm with server.",
+          "price": 240
+        },
+        {
+          "id": "communal-chocolate",
+          "name": "Chocolate",
+          "category": "Non Coffee",
+          "description": "Made with 62% dark chocolate.",
+          "price": 200
+        },
+        {
+          "id": "communal-strawberry-cream",
+          "name": "Strawberry Cream",
+          "category": "Non Coffee",
+          "description": "Iced strawberry compote and milk.",
+          "price": 200
+        },
+        {
+          "id": "communal-blueberry-cream",
+          "name": "Blueberry Cream",
+          "category": "Non Coffee",
+          "description": "Iced blueberry compote and milk.",
+          "price": 200
+        },
+        {
+          "id": "communal-apple-bottom-jeans",
+          "name": "Apple Bottom Jeans",
+          "category": "Signature Mocktails",
+          "description": "Green apple, lemon, apple juice and soda water.",
+          "price": 215
+        },
+        {
+          "id": "communal-pamela-one",
+          "name": "Pamela One",
+          "category": "Signature Mocktails",
+          "description": "Pomelo, grapefruit, calamansi and soda water.",
+          "price": 215
+        },
+        {
+          "id": "communal-bouquet-sour",
+          "name": "Bouquet Sour",
+          "category": "Signature Mocktails",
+          "description": "Rose, butterfly pea tea, lemon and soda water.",
+          "price": 215
+        },
+        {
+          "id": "communal-lycherry-fizz",
+          "name": "Lycherry Fizz",
+          "category": "Signature Mocktails",
+          "description": "Lychee, cherry, lemon and soda water.",
+          "price": 215
+        },
+        {
+          "id": "communal-fizzy-morning",
+          "name": "Fizzy Morning",
+          "category": "Signature Mocktails",
+          "description": "Passionfruit, orange-pineapple and soda water.",
+          "price": 215
+        },
+        {
+          "id": "communal-very-berry",
+          "name": "Very Berry",
+          "category": "Iced Tea Creations",
+          "description": "Berry iced tea.",
+          "price": 190
+        },
+        {
+          "id": "communal-blueberries-mint",
+          "name": "Blueberries & Mint",
+          "category": "Iced Tea Creations",
+          "description": "Blueberry and mint iced tea.",
+          "price": 190
+        },
+        {
+          "id": "communal-peach-lychee",
+          "name": "Peach & Lychee",
+          "category": "Iced Tea Creations",
+          "description": "Peach and lychee iced tea.",
+          "price": 190
+        },
+        {
+          "id": "communal-red-berries",
+          "name": "Red Berries",
+          "category": "Hot Tea",
+          "description": "Berry tea.",
+          "price": 150
+        },
+        {
+          "id": "communal-peppermint",
+          "name": "Peppermint",
+          "category": "Hot Tea",
+          "description": "Peppermint tea.",
+          "price": 150
+        },
+        {
+          "id": "communal-lemon-ginger",
+          "name": "Lemon & Ginger",
+          "category": "Hot Tea",
+          "description": "Lemon and ginger tea.",
+          "price": 150
+        },
+        {
+          "id": "communal-matcha-latte-unsweetened",
+          "name": "Matcha Latte (Unsweetened)",
+          "category": "Matcha Series",
+          "description": "Unsweetened matcha latte.",
+          "price": 200
+        },
+        {
+          "id": "communal-dulce-matcha",
+          "name": "Dulce Matcha",
+          "category": "Matcha Series",
+          "description": "Creamy matcha.",
+          "price": 240
+        },
+        {
+          "id": "communal-maple-oat-matcha",
+          "name": "Maple Oat Matcha",
+          "category": "Matcha Series",
+          "description": "Matcha, oat milk and maple.",
+          "price": 290
+        },
+        {
+          "id": "communal-dirty-matcha",
+          "name": "Dirty Matcha",
+          "category": "Matcha Series",
+          "description": "Matcha latte with double espresso.",
+          "price": 270
+        },
+        {
+          "id": "communal-add-shot",
+          "name": "Add Shot",
+          "category": "Extras",
+          "description": "Additional espresso shot.",
+          "price": 75
+        },
+        {
+          "id": "communal-salmon-salad-nicoise",
+          "name": "Salmon Salad Nicoise",
+          "category": "Salad",
+          "description": "Salmon, greens, potatoes, eggs, beans, tomatoes, anchovy, olives and vinaigrette. Not currently orderable on Grab; confirm with server.",
+          "price": 425
+        },
+        {
+          "id": "communal-salad-lokal",
+          "name": "Salad Lokal",
+          "category": "Salad",
+          "description": "Greens, green and ripe mangoes, salted egg dressing. Not currently orderable on Grab; confirm with server.",
+          "price": 340
+        },
+        {
+          "id": "communal-berry-walnut-salad",
+          "name": "Berry Walnut Salad",
+          "category": "Salad",
+          "description": "Greens, strawberries, cranberries, walnuts, feta and strawberry vinaigrette. Not currently orderable on Grab; confirm with server.",
+          "price": 415
+        }
+      ]
     }
   ],
   "photos": {
@@ -3311,6 +3644,21 @@
     "botejyu-grab-teriyaki-chicken-salad-party-trays": {
       "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013255111840/photo/menueditor_item_ad4b872ac58c4794bad084ccdc0dd999_1733837132068638882.webp",
       "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "communal-americano": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240130093536055109/photo/5564e943146548379c038502553460be_1733742786463952563.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/communal-by-variables-lipa-town-center-delivery/2-C6DGA2VASGDJNN",
+      "checkedOn": "2026-12-24"
+    },
+    "communal-latte": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240130093536049210/photo/6dc1ae2094ae45ff96b7a51629476c38_1733740640652369352.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/communal-by-variables-lipa-town-center-delivery/2-C6DGA2VASGDJNN",
+      "checkedOn": "2026-12-24"
+    },
+    "communal-chocolate": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240130093534088077/photo/5a854964c75d46d192c7dca241474b5f_1733743880182386794.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/communal-by-variables-lipa-town-center-delivery/2-C6DGA2VASGDJNN",
       "checkedOn": "2026-12-24"
     }
   }
