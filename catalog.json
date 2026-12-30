@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-30",
   "restaurants": [
     {
       "id": "botejyu-sm-lipa",
@@ -12943,6 +12943,386 @@
           ],
           "description": "",
           "price": 1170
+        }
+      ]
+    },
+    {
+      "id": "ipponyari-lipa",
+      "name": "Ipponyari",
+      "location": "The Outlets at LIMA Estate, Lipa City",
+      "cuisine": "Japanese",
+      "color": "#F1D6CE",
+      "menuSource": {
+        "url": "https://qrco.de/IpponyariMenu",
+        "checkedOn": "2026-12-30"
+      },
+      "priceSource": {
+        "url": "https://restaurantguru.com/Ippon-Yari-Malvar/menu",
+        "checkedOn": "2026-12-30",
+        "label": "Published menu estimates (official and uploaded menus); confirm in restaurant"
+      },
+      "menu": [
+        {
+          "id": "ipponyari-lipa-gyoza",
+          "name": "Gyoza",
+          "category": "Appetizers",
+          "categories": [
+            "Appetizers"
+          ],
+          "description": "4 pcs",
+          "price": 220
+        },
+        {
+          "id": "ipponyari-lipa-chashumen",
+          "name": "Chashumen",
+          "category": "Ramen & Noodles",
+          "categories": [
+            "Ramen & Noodles"
+          ],
+          "description": "",
+          "price": 490
+        },
+        {
+          "id": "ipponyari-lipa-ebi-tempura",
+          "name": "Ebi Tempura",
+          "category": "Tempura",
+          "categories": [
+            "Tempura"
+          ],
+          "description": "6 pcs",
+          "price": 480
+        },
+        {
+          "id": "ipponyari-lipa-nagasaki-champon",
+          "name": "Nagasaki Champon",
+          "category": "Ramen & Noodles",
+          "categories": [
+            "Ramen & Noodles"
+          ],
+          "description": "",
+          "price": 460
+        },
+        {
+          "id": "ipponyari-lipa-salmon-sashimi",
+          "name": "Salmon Sashimi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "5 slices",
+          "price": 410
+        },
+        {
+          "id": "ipponyari-lipa-california-maki",
+          "name": "California Maki",
+          "category": "Sushi & Maki",
+          "categories": [
+            "Sushi & Maki"
+          ],
+          "description": "",
+          "price": 340
+        },
+        {
+          "id": "ipponyari-lipa-tori-karaage",
+          "name": "Tori Karaage",
+          "category": "Fried Dishes",
+          "categories": [
+            "Fried Dishes"
+          ],
+          "description": "",
+          "price": 280
+        },
+        {
+          "id": "ipponyari-lipa-katsudon",
+          "name": "Katsudon",
+          "category": "Rice Bowls & Curry",
+          "categories": [
+            "Rice Bowls & Curry"
+          ],
+          "description": "",
+          "price": 450
+        },
+        {
+          "id": "ipponyari-lipa-tonkatsu",
+          "name": "Tonkatsu",
+          "category": "Fried Dishes",
+          "categories": [
+            "Fried Dishes"
+          ],
+          "description": "",
+          "price": 340
+        },
+        {
+          "id": "ipponyari-lipa-katsu-curry",
+          "name": "Katsu Curry",
+          "category": "Rice Bowls & Curry",
+          "categories": [
+            "Rice Bowls & Curry"
+          ],
+          "description": "",
+          "price": 480
+        },
+        {
+          "id": "ipponyari-lipa-sashimi-moriawase",
+          "name": "Sashimi Moriawase",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 580
+        },
+        {
+          "id": "ipponyari-lipa-maguro-sashimi",
+          "name": "Maguro Sashimi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 380
+        },
+        {
+          "id": "ipponyari-lipa-hamachi-sashimi",
+          "name": "Hamachi Sashimi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 660
+        },
+        {
+          "id": "ipponyari-lipa-spicy-salmon-sashimi",
+          "name": "Spicy Salmon Sashimi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 490
+        },
+        {
+          "id": "ipponyari-lipa-spicy-tuna-sashimi",
+          "name": "Spicy Tuna Sashimi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 440
+        },
+        {
+          "id": "ipponyari-lipa-chutoro-sashimi",
+          "name": "Chutoro Sashimi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 380
+        },
+        {
+          "id": "ipponyari-lipa-geso-wasa",
+          "name": "Geso Wasa",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 240
+        },
+        {
+          "id": "ipponyari-lipa-ika-sashimi",
+          "name": "Ika Sashimi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 300
+        },
+        {
+          "id": "ipponyari-lipa-aji-tataki",
+          "name": "Aji Tataki",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 280
+        },
+        {
+          "id": "ipponyari-lipa-shimaaji-sashimi",
+          "name": "Shimaaji Sashimi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 290
+        },
+        {
+          "id": "ipponyari-lipa-maguro-yamakake",
+          "name": "Maguro Yamakake",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 360
+        },
+        {
+          "id": "ipponyari-lipa-maguro-natto",
+          "name": "Maguro Natto",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 340
+        },
+        {
+          "id": "ipponyari-lipa-ika-shiokara",
+          "name": "Ika Shiokara",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 210
+        },
+        {
+          "id": "ipponyari-lipa-natto-teishoku",
+          "name": "Natto Teishoku",
+          "category": "Classic Japanese Dishes",
+          "categories": [
+            "Classic Japanese Dishes"
+          ],
+          "description": "",
+          "price": 390
+        },
+        {
+          "id": "ipponyari-lipa-kani-zosui",
+          "name": "Kani Zosui",
+          "category": "Classic Japanese Dishes",
+          "categories": [
+            "Classic Japanese Dishes"
+          ],
+          "description": "",
+          "price": 340
+        },
+        {
+          "id": "ipponyari-lipa-shake-zosui",
+          "name": "Shake Zosui",
+          "category": "Classic Japanese Dishes",
+          "categories": [
+            "Classic Japanese Dishes"
+          ],
+          "description": "",
+          "price": 340
+        },
+        {
+          "id": "ipponyari-lipa-yudofu-good-for-1",
+          "name": "Yudofu (Good for 1)",
+          "category": "Hot Pot",
+          "categories": [
+            "Hot Pot"
+          ],
+          "description": "",
+          "price": 300
+        },
+        {
+          "id": "ipponyari-lipa-chanko-nabe-good-for-3",
+          "name": "Chanko Nabe (Good for 3)",
+          "category": "Hot Pot",
+          "categories": [
+            "Hot Pot"
+          ],
+          "description": "",
+          "price": 1740
+        },
+        {
+          "id": "ipponyari-lipa-wagyu-sukiyaki-good-for-1",
+          "name": "Wagyu Sukiyaki (Good for 1)",
+          "category": "Hot Pot",
+          "categories": [
+            "Hot Pot"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:ipponyari-lipa-wagyu-sukiyaki",
+            "name": "Wagyu Sukiyaki",
+            "label": "Good for 1",
+            "order": 0
+          }
+        },
+        {
+          "id": "ipponyari-lipa-wagyu-sukiyaki-good-for-3",
+          "name": "Wagyu Sukiyaki (Good for 3)",
+          "category": "Hot Pot",
+          "categories": [
+            "Hot Pot"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:ipponyari-lipa-wagyu-sukiyaki",
+            "name": "Wagyu Sukiyaki",
+            "label": "Good for 3",
+            "order": 1
+          }
+        },
+        {
+          "id": "ipponyari-lipa-soup-for-1",
+          "name": "Soup (For 1)",
+          "category": "Additional Orders",
+          "categories": [
+            "Additional Orders"
+          ],
+          "description": "",
+          "price": 170
+        },
+        {
+          "id": "ipponyari-lipa-zosui-set",
+          "name": "Zosui Set",
+          "category": "Additional Orders",
+          "categories": [
+            "Additional Orders"
+          ],
+          "description": "",
+          "price": 180
+        },
+        {
+          "id": "ipponyari-lipa-udon-noodles",
+          "name": "Udon Noodles",
+          "category": "Additional Orders",
+          "categories": [
+            "Additional Orders"
+          ],
+          "description": "",
+          "price": 130
+        },
+        {
+          "id": "ipponyari-lipa-okonomiyaki-mix-ten",
+          "name": "Okonomiyaki Mix Ten",
+          "category": "Okonomiyaki",
+          "categories": [
+            "Okonomiyaki"
+          ],
+          "description": "",
+          "price": 360
+        },
+        {
+          "id": "ipponyari-lipa-takoyaki",
+          "name": "Takoyaki",
+          "category": "Takoyaki",
+          "categories": [
+            "Takoyaki"
+          ],
+          "description": "",
+          "price": null
         }
       ]
     }
