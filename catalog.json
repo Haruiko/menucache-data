@@ -16887,6 +16887,1706 @@
           "price": 270
         }
       ]
+    },
+    {
+      "id": "classic-savory-sm-city-lipa",
+      "name": "Classic Savory",
+      "location": "SM City Lipa",
+      "cuisine": "Chinese-Filipino",
+      "color": "#F5DEC2",
+      "menuSource": {
+        "url": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+        "checkedOn": "2026-12-31"
+      },
+      "priceSource": {
+        "url": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+        "checkedOn": "2026-12-31",
+        "label": "GrabFood delivery prices; confirm dine-in prices"
+      },
+      "menu": [
+        {
+          "id": "classic-savory-sm-city-lipa-whole-classic-chicken",
+          "name": "Whole Classic Chicken",
+          "category": "Chicken",
+          "categories": [
+            "Chicken",
+            "For You"
+          ],
+          "description": "",
+          "price": 780,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-classic-chicken",
+            "name": "Classic Chicken",
+            "label": "Whole",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-half-classic-chicken",
+          "name": "Half Classic Chicken",
+          "category": "Chicken",
+          "categories": [
+            "Chicken",
+            "For You"
+          ],
+          "description": "",
+          "price": 415,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-classic-chicken",
+            "name": "Classic Chicken",
+            "label": "Half",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-longlife-pancit-canton",
+          "name": "Longlife Pancit Canton",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles",
+            "For You"
+          ],
+          "description": "",
+          "price": 410,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-longlife-pancit-canton",
+            "name": "Longlife Pancit Canton",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-chopsuey-with-crispy-pork-belly",
+          "name": "Chopsuey With Crispy Pork Belly",
+          "category": "Vegetables",
+          "categories": [
+            "Vegetables",
+            "For You"
+          ],
+          "description": "",
+          "price": 465
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-hot-sour-soup",
+          "name": "Hot & Sour Soup",
+          "category": "Soups",
+          "categories": [
+            "Soups",
+            "For You"
+          ],
+          "description": "",
+          "price": 380
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-miki-bihon-binondo",
+          "name": "Miki Bihon Binondo",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles",
+            "For You"
+          ],
+          "description": "",
+          "price": 410,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-miki-bihon-binondo",
+            "name": "Miki Bihon Binondo",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-nido-soup-with-quail-eggs",
+          "name": "Nido Soup With Quail Eggs",
+          "category": "Soups",
+          "categories": [
+            "Soups",
+            "For You"
+          ],
+          "description": "",
+          "price": 380
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-cream-corn-crab-soup",
+          "name": "Cream Corn & Crab Soup",
+          "category": "Soups",
+          "categories": [
+            "Soups",
+            "For You"
+          ],
+          "description": "",
+          "price": 380
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-crispy-seafood-canton",
+          "name": "Crispy Seafood Canton",
+          "category": "Chef's Signature Series",
+          "categories": [
+            "Chef's Signature Series"
+          ],
+          "description": "",
+          "price": 485
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-salted-egg-chicken-chops",
+          "name": "Salted Egg Chicken Chops",
+          "category": "Chef's Signature Series",
+          "categories": [
+            "Chef's Signature Series"
+          ],
+          "description": "",
+          "price": 430
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-x-o-fried-rice",
+          "name": "X.O. Fried Rice",
+          "category": "Chef's Signature Series",
+          "categories": [
+            "Chef's Signature Series"
+          ],
+          "description": "",
+          "price": 415
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-golden-shrimp-relleno",
+          "name": "Golden Shrimp Relleno",
+          "category": "Chef's Signature Series",
+          "categories": [
+            "Chef's Signature Series"
+          ],
+          "description": "",
+          "price": 495
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-honey-glazed-spareribs",
+          "name": "Honey Glazed Spareribs",
+          "category": "Chef's Signature Series",
+          "categories": [
+            "Chef's Signature Series"
+          ],
+          "description": "",
+          "price": 405
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-buttered-chicken",
+          "name": "Buttered Chicken",
+          "category": "Chicken",
+          "categories": [
+            "Chicken"
+          ],
+          "description": "",
+          "price": 475,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-buttered-chicken",
+            "name": "Buttered Chicken",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-general-s-garlic-chicken",
+          "name": "General's Garlic Chicken",
+          "category": "Chicken",
+          "categories": [
+            "Chicken"
+          ],
+          "description": "",
+          "price": 475,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-general-s-garlic-chicken",
+            "name": "General's Garlic Chicken",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-beef-in-mushroom-gravy",
+          "name": "Beef In Mushroom Gravy",
+          "category": "Beef",
+          "categories": [
+            "Beef"
+          ],
+          "description": "",
+          "price": 495
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-crunchy-beef-strips",
+          "name": "Crunchy Beef Strips",
+          "category": "Beef",
+          "categories": [
+            "Beef"
+          ],
+          "description": "",
+          "price": 515
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-beef-with-broccoli",
+          "name": "Beef With Broccoli",
+          "category": "Beef",
+          "categories": [
+            "Beef"
+          ],
+          "description": "",
+          "price": 605
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-classic-beef-stew",
+          "name": "Classic Beef Stew",
+          "category": "Beef",
+          "categories": [
+            "Beef"
+          ],
+          "description": "",
+          "price": 605
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-special-kikiam",
+          "name": "Special Kikiam",
+          "category": "Pork",
+          "categories": [
+            "Pork"
+          ],
+          "description": "",
+          "price": 385
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-braised-pork-belly",
+          "name": "Braised Pork Belly",
+          "category": "Pork",
+          "categories": [
+            "Pork"
+          ],
+          "description": "",
+          "price": 565
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-fried-pork-and-shrimp-dumplings",
+          "name": "Fried Pork And Shrimp Dumplings",
+          "category": "Pork",
+          "categories": [
+            "Pork"
+          ],
+          "description": "",
+          "price": 405,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-fried-pork-and-shrimp-dumplings",
+            "name": "Fried Pork And Shrimp Dumplings",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-lechon-macau",
+          "name": "Lechon Macau",
+          "category": "Pork",
+          "categories": [
+            "Pork"
+          ],
+          "description": "",
+          "price": 585
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-pata-tim-special",
+          "name": "Pata Tim Special",
+          "category": "Pork",
+          "categories": [
+            "Pork"
+          ],
+          "description": "",
+          "price": 755
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-salt-pepper-spareribs",
+          "name": "Salt & Pepper Spareribs",
+          "category": "Pork",
+          "categories": [
+            "Pork"
+          ],
+          "description": "",
+          "price": 465,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-salt-pepper-spareribs",
+            "name": "Salt & Pepper Spareribs",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-savory-shanghai-rolls",
+          "name": "Savory Shanghai Rolls",
+          "category": "Pork",
+          "categories": [
+            "Pork"
+          ],
+          "description": "",
+          "price": 375,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-savory-shanghai-rolls",
+            "name": "Savory Shanghai Rolls",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-sweet-sour-pork",
+          "name": "Sweet & Sour Pork",
+          "category": "Pork",
+          "categories": [
+            "Pork"
+          ],
+          "description": "",
+          "price": 445,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-sweet-sour-pork",
+            "name": "Sweet & Sour Pork",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-spicy-shrimp-in-chili-garlic-sauce",
+          "name": "Spicy Shrimp In Chili Garlic Sauce",
+          "category": "Seafood",
+          "categories": [
+            "Seafood"
+          ],
+          "description": "",
+          "price": 415
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-creamy-mushroom-fish-fillet",
+          "name": "Creamy Mushroom Fish Fillet",
+          "category": "Seafood",
+          "categories": [
+            "Seafood"
+          ],
+          "description": "",
+          "price": 395,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-creamy-mushroom-fish-fillet",
+            "name": "Creamy Mushroom Fish Fillet",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-fish-fillet-tofu-chili-garlic",
+          "name": "Fish Fillet Tofu Chili Garlic",
+          "category": "Seafood",
+          "categories": [
+            "Seafood"
+          ],
+          "description": "",
+          "price": 395,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-fish-fillet-tofu-chili-garlic",
+            "name": "Fish Fillet Tofu Chili Garlic",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-fish-fillet-tofu-in-tausi-sauce",
+          "name": "Fish Fillet  Tofu In Tausi Sauce",
+          "category": "Seafood",
+          "categories": [
+            "Seafood"
+          ],
+          "description": "",
+          "price": 415,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-fish-fillet-tofu-in-tausi-sauce",
+            "name": "Fish Fillet  Tofu In Tausi Sauce",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-salt-pepper-squid",
+          "name": "Salt & Pepper Squid",
+          "category": "Seafood",
+          "categories": [
+            "Seafood"
+          ],
+          "description": "",
+          "price": 385,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-salt-pepper-squid",
+            "name": "Salt & Pepper Squid",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-mixed-seafood-with-broccoli",
+          "name": "Mixed Seafood With Broccoli",
+          "category": "Seafood",
+          "categories": [
+            "Seafood"
+          ],
+          "description": "",
+          "price": 425
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-spicy-seafood",
+          "name": "Spicy Seafood",
+          "category": "Seafood",
+          "categories": [
+            "Seafood"
+          ],
+          "description": "",
+          "price": 465
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-spicy-squid",
+          "name": "Spicy Squid",
+          "category": "Seafood",
+          "categories": [
+            "Seafood"
+          ],
+          "description": "",
+          "price": 385
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-sweet-sour-fish-fillet",
+          "name": "Sweet & Sour Fish Fillet",
+          "category": "Seafood",
+          "categories": [
+            "Seafood"
+          ],
+          "description": "",
+          "price": 385,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-sweet-sour-fish-fillet",
+            "name": "Sweet & Sour Fish Fillet",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-wawi-s-crab-foo-yong",
+          "name": "Wawi's Crab Foo Yong",
+          "category": "Seafood",
+          "categories": [
+            "Seafood"
+          ],
+          "description": "",
+          "price": 445
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-white-fish-fillet-with-ginger-sauce",
+          "name": "White Fish Fillet with Ginger Sauce",
+          "category": "Seafood",
+          "categories": [
+            "Seafood"
+          ],
+          "description": "",
+          "price": 385
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-steamed-rice",
+          "name": "Steamed Rice",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles"
+          ],
+          "description": "",
+          "price": 75
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-chami",
+          "name": "Chami",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles"
+          ],
+          "description": "",
+          "price": 410
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-savory-classic-lomi-soup",
+          "name": "Savory Classic Lomi Soup",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles"
+          ],
+          "description": "",
+          "price": 410
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-pancit-bihon-guisado",
+          "name": "Pancit Bihon Guisado",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles"
+          ],
+          "description": "",
+          "price": 365,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-pancit-bihon-guisado",
+            "name": "Pancit Bihon Guisado",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-seafood-mushroom-stir-fry-noodles",
+          "name": "Seafood Mushroom Stir-Fry Noodles",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles"
+          ],
+          "description": "",
+          "price": 425
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-imperial-beef-fried-rice",
+          "name": "Imperial Beef Fried Rice",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles"
+          ],
+          "description": "",
+          "price": 395
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-savory-fried-rice",
+          "name": "Savory Fried Rice",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles"
+          ],
+          "description": "",
+          "price": 395
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-seafood-fried-rice",
+          "name": "Seafood Fried Rice",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles"
+          ],
+          "description": "",
+          "price": 415
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-yang-chow-fried-rice",
+          "name": "Yang Chow Fried Rice",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles"
+          ],
+          "description": "",
+          "price": 395,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-yang-chow-fried-rice",
+            "name": "Yang Chow Fried Rice",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-beef-and-wanton-mami",
+          "name": "Beef and Wanton Mami",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles"
+          ],
+          "description": "",
+          "price": 395
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-beef-mami",
+          "name": "Beef Mami",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles"
+          ],
+          "description": "",
+          "price": 395
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-wanton-mami",
+          "name": "Wanton Mami",
+          "category": "Rice & Noodles",
+          "categories": [
+            "Rice & Noodles"
+          ],
+          "description": "",
+          "price": 365
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-seafood-treasure-soup",
+          "name": "Seafood Treasure Soup",
+          "category": "Soups",
+          "categories": [
+            "Soups"
+          ],
+          "description": "",
+          "price": 380
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-spinach-seafood-soup",
+          "name": "Spinach & Seafood Soup",
+          "category": "Soups",
+          "categories": [
+            "Soups"
+          ],
+          "description": "",
+          "price": 380
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-wanton-soup",
+          "name": "Wanton Soup",
+          "category": "Soups",
+          "categories": [
+            "Soups"
+          ],
+          "description": "",
+          "price": 340
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-chopsuey",
+          "name": "Chopsuey",
+          "category": "Vegetables",
+          "categories": [
+            "Vegetables"
+          ],
+          "description": "",
+          "price": 355,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-chopsuey",
+            "name": "Chopsuey",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-four-season-green-beans",
+          "name": "Four Season Green Beans",
+          "category": "Vegetables",
+          "categories": [
+            "Vegetables"
+          ],
+          "description": "",
+          "price": 355,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-four-season-green-beans",
+            "name": "Four Season Green Beans",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-garlic-spinach",
+          "name": "Garlic Spinach",
+          "category": "Vegetables",
+          "categories": [
+            "Vegetables"
+          ],
+          "description": "",
+          "price": 325
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-lo-han-chai",
+          "name": "Lo Han Chai",
+          "category": "Vegetables",
+          "categories": [
+            "Vegetables"
+          ],
+          "description": "",
+          "price": 355
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-seaweed-tofu-bites",
+          "name": "Seaweed Tofu Bites",
+          "category": "Vegetables",
+          "categories": [
+            "Vegetables"
+          ],
+          "description": "",
+          "price": 355
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-small-party-noodles-miki-bihon",
+          "name": "Small Party Noodles- Miki Bihon",
+          "category": "Party Tray Noodles",
+          "categories": [
+            "Party Tray Noodles"
+          ],
+          "description": "Serves 6–8",
+          "price": 810,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-miki-bihon-binondo",
+            "name": "Miki Bihon Binondo",
+            "label": "Small party noodles (6–8 persons)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-small-party-noodles-canton",
+          "name": "Small Party Noodles- Canton",
+          "category": "Party Tray Noodles",
+          "categories": [
+            "Party Tray Noodles"
+          ],
+          "description": "Serves 6–8",
+          "price": 810,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-longlife-pancit-canton",
+            "name": "Longlife Pancit Canton",
+            "label": "Small party noodles (6–8 persons)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-small-party-noodles-bihon",
+          "name": "Small Party Noodles- Bihon",
+          "category": "Party Tray Noodles",
+          "categories": [
+            "Party Tray Noodles"
+          ],
+          "description": "Serves 6–8",
+          "price": 810,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-pancit-bihon-guisado",
+            "name": "Pancit Bihon Guisado",
+            "label": "Small party noodles (6–8 persons)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-small-party-noodles-stir-fry-noodles",
+          "name": "Small Party Noodles- Stir Fry Noodles",
+          "category": "Party Tray Noodles",
+          "categories": [
+            "Party Tray Noodles"
+          ],
+          "description": "Serves 6–8",
+          "price": 810,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-party-noodles-stir-fry-noodles",
+            "name": "Party Noodles - Stir Fry Noodles",
+            "label": "Small party noodles (6–8 persons)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-big-party-noodles-miki-bihon",
+          "name": "Big Party Noodles- Miki Bihon",
+          "category": "Party Tray Noodles",
+          "categories": [
+            "Party Tray Noodles"
+          ],
+          "description": "Serves 16–18",
+          "price": 1620,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-miki-bihon-binondo",
+            "name": "Miki Bihon Binondo",
+            "label": "Big party noodles (16–18 persons)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-big-party-noodles-canton",
+          "name": "Big Party Noodles- Canton",
+          "category": "Party Tray Noodles",
+          "categories": [
+            "Party Tray Noodles"
+          ],
+          "description": "Serves 16–18",
+          "price": 1620,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-longlife-pancit-canton",
+            "name": "Longlife Pancit Canton",
+            "label": "Big party noodles (16–18 persons)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-big-party-noodles-bihon",
+          "name": "Big Party Noodles- Bihon",
+          "category": "Party Tray Noodles",
+          "categories": [
+            "Party Tray Noodles"
+          ],
+          "description": "Serves 16–18",
+          "price": 1620,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-pancit-bihon-guisado",
+            "name": "Pancit Bihon Guisado",
+            "label": "Big party noodles (16–18 persons)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-big-party-noodles-stir-fry-noodles",
+          "name": "Big Party Noodles- Stir Fry Noodles",
+          "category": "Party Tray Noodles",
+          "categories": [
+            "Party Tray Noodles"
+          ],
+          "description": "Serves 16–18",
+          "price": 1620,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-party-noodles-stir-fry-noodles",
+            "name": "Party Noodles - Stir Fry Noodles",
+            "label": "Big party noodles (16–18 persons)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-box-chopsuey",
+          "name": "Party Box - Chopsuey",
+          "category": "Classic Party Box",
+          "categories": [
+            "Classic Party Box"
+          ],
+          "description": "Serves 6–8",
+          "price": 845,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-chopsuey",
+            "name": "Chopsuey",
+            "label": "Party Box (6–8)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-box-broccoli-in-oyster-sauce",
+          "name": "Party Box - Broccoli In Oyster Sauce",
+          "category": "Classic Party Box",
+          "categories": [
+            "Classic Party Box"
+          ],
+          "description": "Serves 6–8",
+          "price": 845
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-box-creamy-mushroom-fish-fillet",
+          "name": "Party Box - Creamy Mushroom Fish Fillet",
+          "category": "Classic Party Box",
+          "categories": [
+            "Classic Party Box"
+          ],
+          "description": "Serves 6–8",
+          "price": 975,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-creamy-mushroom-fish-fillet",
+            "name": "Creamy Mushroom Fish Fillet",
+            "label": "Party Box (6–8)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-box-fish-fillet-tofu-chili-garlic",
+          "name": "Party Box - Fish Fillet Tofu Chili Garlic",
+          "category": "Classic Party Box",
+          "categories": [
+            "Classic Party Box"
+          ],
+          "description": "Serves 6–8",
+          "price": 975,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-fish-fillet-tofu-chili-garlic",
+            "name": "Fish Fillet Tofu Chili Garlic",
+            "label": "Party Box (6–8)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-box-fish-fillet-tofu-in-tausi-sauce",
+          "name": "Party Box - Fish Fillet Tofu In Tausi Sauce",
+          "category": "Classic Party Box",
+          "categories": [
+            "Classic Party Box"
+          ],
+          "description": "Serves 6–8",
+          "price": 975,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-fish-fillet-tofu-in-tausi-sauce",
+            "name": "Fish Fillet  Tofu In Tausi Sauce",
+            "label": "Party Box (6–8)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-box-four-season-green-beans",
+          "name": "Party Box - Four Season Green Beans",
+          "category": "Classic Party Box",
+          "categories": [
+            "Classic Party Box"
+          ],
+          "description": "Serves 6–8",
+          "price": 875,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-four-season-green-beans",
+            "name": "Four Season Green Beans",
+            "label": "Party Box (6–8)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-box-fried-pork-shrimp-dumplings",
+          "name": "Party Box - Fried Pork & Shrimp Dumplings",
+          "category": "Classic Party Box",
+          "categories": [
+            "Classic Party Box"
+          ],
+          "description": "Serves 6–8",
+          "price": 875,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-fried-pork-and-shrimp-dumplings",
+            "name": "Fried Pork And Shrimp Dumplings",
+            "label": "Party Box (6–8)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-box-savory-shanghai-rolls",
+          "name": "Party Box - Savory Shanghai Rolls",
+          "category": "Classic Party Box",
+          "categories": [
+            "Classic Party Box"
+          ],
+          "description": "Serves 8–10",
+          "price": 1095,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-savory-shanghai-rolls",
+            "name": "Savory Shanghai Rolls",
+            "label": "Party Box (8–10)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-box-salt-pepper-spareribs",
+          "name": "Party Box - Salt & Pepper Spareribs",
+          "category": "Classic Party Box",
+          "categories": [
+            "Classic Party Box"
+          ],
+          "description": "Serves 6–8",
+          "price": 1075,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-salt-pepper-spareribs",
+            "name": "Salt & Pepper Spareribs",
+            "label": "Party Box (6–8)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-box-salt-pepper-squid",
+          "name": "Party Box - Salt & Pepper Squid",
+          "category": "Classic Party Box",
+          "categories": [
+            "Classic Party Box"
+          ],
+          "description": "Serves 6–8",
+          "price": 975,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-salt-pepper-squid",
+            "name": "Salt & Pepper Squid",
+            "label": "Party Box (6–8)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-box-sweet-sour-fish-fillet",
+          "name": "Party Box - Sweet & Sour Fish Fillet",
+          "category": "Classic Party Box",
+          "categories": [
+            "Classic Party Box"
+          ],
+          "description": "Serves 6–8",
+          "price": 975,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-sweet-sour-fish-fillet",
+            "name": "Sweet & Sour Fish Fillet",
+            "label": "Party Box (6–8)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-box-sweet-sour-pork",
+          "name": "Party Box - Sweet & Sour Pork",
+          "category": "Classic Party Box",
+          "categories": [
+            "Classic Party Box"
+          ],
+          "description": "Serves 6–8",
+          "price": 975,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-sweet-sour-pork",
+            "name": "Sweet & Sour Pork",
+            "label": "Party Box (6–8)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-chopsuey",
+          "name": "Party Tray-Chopsuey",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 18–20",
+          "price": 1915,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-chopsuey",
+            "name": "Chopsuey",
+            "label": "Party Tray (18–20)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-yang-chow-fried-rice",
+          "name": "Party Tray-Yang Chow Fried Rice",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 16–18",
+          "price": 1565,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-yang-chow-fried-rice",
+            "name": "Yang Chow Fried Rice",
+            "label": "Party Tray (16–18)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-buttered-chicken",
+          "name": "Party Tray-Buttered Chicken",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 18–20",
+          "price": 1945,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-buttered-chicken",
+            "name": "Buttered Chicken",
+            "label": "Party Tray (18–20)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-creamy-mushroom-fish-fillet",
+          "name": "Party Tray-Creamy Mushroom Fish Fillet",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 18–20",
+          "price": 2140,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-creamy-mushroom-fish-fillet",
+            "name": "Creamy Mushroom Fish Fillet",
+            "label": "Party Tray (18–20)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-fish-fillet-tofu-chili-garlic",
+          "name": "Party Tray-Fish Fillet Tofu Chili Garlic",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 18–20",
+          "price": 1870,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-fish-fillet-tofu-chili-garlic",
+            "name": "Fish Fillet Tofu Chili Garlic",
+            "label": "Party Tray (18–20)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-fish-fillet-tofu-in-tausi-sauce",
+          "name": "Party Tray-Fish Fillet Tofu in Tausi Sauce",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 18–20",
+          "price": 2080,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-fish-fillet-tofu-in-tausi-sauce",
+            "name": "Fish Fillet  Tofu In Tausi Sauce",
+            "label": "Party Tray (18–20)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-four-season-green-beans",
+          "name": "Party Tray-Four Season Green Beans",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 18–20",
+          "price": 1575,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-four-season-green-beans",
+            "name": "Four Season Green Beans",
+            "label": "Party Tray (18–20)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-fried-pork-shrimp-dumplings",
+          "name": "Party Tray-Fried Pork & Shrimp Dumplings",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 18–20",
+          "price": 1850,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-fried-pork-and-shrimp-dumplings",
+            "name": "Fried Pork And Shrimp Dumplings",
+            "label": "Party Tray (18–20)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-general-s-garlic-chicken",
+          "name": "Party Tray-General's Garlic Chicken",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 18–20",
+          "price": 1945,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-general-s-garlic-chicken",
+            "name": "General's Garlic Chicken",
+            "label": "Party Tray (18–20)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-savory-shanghai-rolls",
+          "name": "Party Tray-Savory Shanghai Rolls",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 18–20",
+          "price": 2150,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-savory-shanghai-rolls",
+            "name": "Savory Shanghai Rolls",
+            "label": "Party Tray (18–20)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-salt-pepper-spareribs",
+          "name": "Party Tray-Salt & Pepper Spareribs",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 18–20",
+          "price": 2685,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-salt-pepper-spareribs",
+            "name": "Salt & Pepper Spareribs",
+            "label": "Party Tray (18–20)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-salt-pepper-squid",
+          "name": "Party Tray-Salt & Pepper Squid",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 18–20",
+          "price": 2070,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-salt-pepper-squid",
+            "name": "Salt & Pepper Squid",
+            "label": "Party Tray (18–20)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-party-tray-sweet-sour-fish-fillet",
+          "name": "Party Tray-Sweet & Sour Fish Fillet",
+          "category": "Classic Party Tray",
+          "categories": [
+            "Classic Party Tray"
+          ],
+          "description": "Serves 18–20",
+          "price": 2080,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-sweet-sour-fish-fillet",
+            "name": "Sweet & Sour Fish Fillet",
+            "label": "Party Tray (18–20)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-iced-coffee-jelly",
+          "name": "Iced Coffee Jelly",
+          "category": "Classic Coolers",
+          "categories": [
+            "Classic Coolers"
+          ],
+          "description": "",
+          "price": 175
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-mango-fruit-tea",
+          "name": "Mango Fruit Tea",
+          "category": "Classic Coolers",
+          "categories": [
+            "Classic Coolers"
+          ],
+          "description": "",
+          "price": 165
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-peach-fruit-tea",
+          "name": "Peach Fruit Tea",
+          "category": "Classic Coolers",
+          "categories": [
+            "Classic Coolers"
+          ],
+          "description": "",
+          "price": 165
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-strawberry-fruit-tea",
+          "name": "Strawberry Fruit Tea",
+          "category": "Classic Coolers",
+          "categories": [
+            "Classic Coolers"
+          ],
+          "description": "",
+          "price": 165
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-strawberry-silk-cream",
+          "name": "Strawberry Silk Cream",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "",
+          "price": 215
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-mango-sago-supreme",
+          "name": "Mango Sago Supreme",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "",
+          "price": 115,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-mango-sago-supreme",
+            "name": "Mango Sago Supreme",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-coconut-coffee-jelly",
+          "name": "Coconut Coffee Jelly",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "",
+          "price": 115,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-coconut-coffee-jelly",
+            "name": "Coconut Coffee Jelly",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-fried-banana",
+          "name": "Fried Banana",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "",
+          "price": 115
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-espresso-silk-cream",
+          "name": "Espresso Silk Cream",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "",
+          "price": 215
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-small-tub-mango-sago-supreme",
+          "name": "Small Tub Mango Sago Supreme",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "Serves 3",
+          "price": 300,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-mango-sago-supreme",
+            "name": "Mango Sago Supreme",
+            "label": "Small tub (3 persons)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-large-tub-mango-sago-supreme",
+          "name": "Large Tub Mango Sago Supreme",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "Serves 6",
+          "price": 575,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-mango-sago-supreme",
+            "name": "Mango Sago Supreme",
+            "label": "Large tub (6 persons)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-small-tub-coconut-coffee-jelly",
+          "name": "Small Tub Coconut Coffee Jelly",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "Serves 3",
+          "price": 300,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-coconut-coffee-jelly",
+            "name": "Coconut Coffee Jelly",
+            "label": "Small tub (3 persons)",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-large-tub-coconut-coffee-jelly",
+          "name": "Large Tub Coconut Coffee Jelly",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "Serves 6",
+          "price": 575,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-coconut-coffee-jelly",
+            "name": "Coconut Coffee Jelly",
+            "label": "Large tub (6 persons)",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-pineapple-juice",
+          "name": "Pineapple Juice",
+          "category": "Drinks",
+          "categories": [
+            "Drinks"
+          ],
+          "description": "",
+          "price": 85
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-savory-blend-iced-tea",
+          "name": "Savory Blend Iced Tea",
+          "category": "Drinks",
+          "categories": [
+            "Drinks"
+          ],
+          "description": "",
+          "price": 80
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-savory-tropical-cooler",
+          "name": "Savory Tropical Cooler",
+          "category": "Drinks",
+          "categories": [
+            "Drinks"
+          ],
+          "description": "",
+          "price": 80
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-mountain-dew",
+          "name": "Mountain Dew",
+          "category": "Drinks",
+          "categories": [
+            "Drinks"
+          ],
+          "description": "",
+          "price": 85
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-mug-rootbeer",
+          "name": "Mug Rootbeer",
+          "category": "Drinks",
+          "categories": [
+            "Drinks"
+          ],
+          "description": "",
+          "price": 85
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-bottled-water",
+          "name": "Bottled Water",
+          "category": "Drinks",
+          "categories": [
+            "Drinks"
+          ],
+          "description": "",
+          "price": 55
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-pepsi-regular",
+          "name": "Pepsi Regular",
+          "category": "Drinks",
+          "categories": [
+            "Drinks"
+          ],
+          "description": "",
+          "price": 85,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-pepsi",
+            "name": "Pepsi",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-pepsi-light-diet",
+          "name": "Pepsi Light/Diet",
+          "category": "Drinks",
+          "categories": [
+            "Drinks"
+          ],
+          "description": "",
+          "price": 85,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-pepsi",
+            "name": "Pepsi",
+            "label": "Light/Diet",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-pepsi-max",
+          "name": "Pepsi Max",
+          "category": "Drinks",
+          "categories": [
+            "Drinks"
+          ],
+          "description": "",
+          "price": 85,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-pepsi",
+            "name": "Pepsi",
+            "label": "Max",
+            "order": 2
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-7-up-regular",
+          "name": "7-Up Regular",
+          "category": "Drinks",
+          "categories": [
+            "Drinks"
+          ],
+          "description": "",
+          "price": 85,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-7-up",
+            "name": "7-Up",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-7-up-light-diet",
+          "name": "7-Up Light/Diet",
+          "category": "Drinks",
+          "categories": [
+            "Drinks"
+          ],
+          "description": "",
+          "price": 85,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-7-up",
+            "name": "7-Up",
+            "label": "Light/Diet",
+            "order": 1
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-combo-a",
+          "name": "Combo A",
+          "category": "Combo Meals",
+          "categories": [
+            "Combo Meals"
+          ],
+          "description": "Serves 2. Choice of chicken, rice, Shanghai rolls and pancit canton.",
+          "price": 645
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-combo-b1",
+          "name": "Combo B1",
+          "category": "Combo Meals",
+          "categories": [
+            "Combo Meals"
+          ],
+          "description": "Serves 1. Chicken choice, creamy fish fillet, rice, fried banana and Pepsi.",
+          "price": 365
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-combo-b2",
+          "name": "Combo B2",
+          "category": "Combo Meals",
+          "categories": [
+            "Combo Meals"
+          ],
+          "description": "Serves 1. Chicken choice, salt and pepper squid, rice, fried banana and Pepsi.",
+          "price": 365
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-combo-b3",
+          "name": "Combo B3",
+          "category": "Combo Meals",
+          "categories": [
+            "Combo Meals"
+          ],
+          "description": "Serves 1. Chicken choice, salt and pepper spareribs, rice, fried banana and Pepsi.",
+          "price": 365
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-combo-b4",
+          "name": "Combo B4",
+          "category": "Combo Meals",
+          "categories": [
+            "Combo Meals"
+          ],
+          "description": "Serves 1. Chicken choice, sweet and sour pork, rice, fried banana and Pepsi.",
+          "price": 365
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-cl-1",
+          "name": "CL 1",
+          "category": "Incredi-Bowls",
+          "categories": [
+            "Incredi-Bowls"
+          ],
+          "description": "Lechon Macau, chopsuey and steamed rice.",
+          "price": 495
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-cl-2",
+          "name": "CL 2",
+          "category": "Incredi-Bowls",
+          "categories": [
+            "Incredi-Bowls"
+          ],
+          "description": "Sweet soy pork chop, Shanghai rolls and steamed rice.",
+          "price": 495
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-cl-3",
+          "name": "CL 3",
+          "category": "Incredi-Bowls",
+          "categories": [
+            "Incredi-Bowls"
+          ],
+          "description": "Chili garlic fish and tofu, pork and shrimp dumplings, Yang Chow rice.",
+          "price": 495
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-cl-4",
+          "name": "CL 4",
+          "category": "Incredi-Bowls",
+          "categories": [
+            "Incredi-Bowls"
+          ],
+          "description": "Sweet and sour fish, salt and pepper squid, tausi tofu and Yang Chow rice.",
+          "price": 495
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-bl-1",
+          "name": "BL 1",
+          "category": "Incredi-Bowls",
+          "categories": [
+            "Incredi-Bowls"
+          ],
+          "description": "Braised pork belly, salt and pepper squid and steamed rice.",
+          "price": 495
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-bl-2",
+          "name": "BL 2",
+          "category": "Incredi-Bowls",
+          "categories": [
+            "Incredi-Bowls"
+          ],
+          "description": "Spicy seafood, crunchy beef strips and steamed rice.",
+          "price": 495
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-bl-3",
+          "name": "BL 3",
+          "category": "Incredi-Bowls",
+          "categories": [
+            "Incredi-Bowls"
+          ],
+          "description": "Beef stew, creamy mushroom fish fillet and steamed rice.",
+          "price": 495
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-regular-salo-salo-bilao",
+          "name": "Regular Salo-Salo Bilao",
+          "category": "Salo-Salo Sa Bilao",
+          "categories": [
+            "Salo-Salo Sa Bilao"
+          ],
+          "description": "Serves 6. Choose chicken, seafood and meat; includes Yang Chow rice.",
+          "price": 1885,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-salo-salo-bilao",
+            "name": "Salo-Salo Bilao",
+            "label": "Regular (6 persons)",
+            "order": 0
+          }
+        },
+        {
+          "id": "classic-savory-sm-city-lipa-large-salo-salo-bilao",
+          "name": "Large Salo-Salo Bilao",
+          "category": "Salo-Salo Sa Bilao",
+          "categories": [
+            "Salo-Salo Sa Bilao"
+          ],
+          "description": "Serves 8. Choose chicken, seafood and meat; includes Yang Chow rice.",
+          "price": 2795,
+          "variant": {
+            "familyId": "variant:classic-savory-sm-city-lipa-salo-salo-bilao",
+            "name": "Salo-Salo Bilao",
+            "label": "Large (8 persons)",
+            "order": 1
+          }
+        }
+      ]
     }
   ],
   "photos": {
@@ -17574,6 +19274,566 @@
       "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240130093534088077/photo/5a854964c75d46d192c7dca241474b5f_1733743880182386794.webp",
       "source": "https://food.grab.com/ph/en/restaurant/communal-by-variables-lipa-town-center-delivery/2-C6DGA2VASGDJNN",
       "checkedOn": "2026-12-24"
+    },
+    "classic-savory-sm-city-lipa-whole-classic-chicken": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135905013713/photo/cd2bb322e5d4474b8421907d2dd3b430_1634622068705686761.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-half-classic-chicken": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906338264/photo/d8def5d05dce4f6ca8ee265403d37aa3_1634622068944997443.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-longlife-pancit-canton": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906050253/photo/86991246da124cc0919a36518b7bd022_1634622076327580073.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-chopsuey-with-crispy-pork-belly": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135905078288/photo/eeef9570723e4a56be273a9986907170_1634622075297424611.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-hot-sour-soup": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906036356/photo/fb93d32626114f1e8448fe80bafe9aee_1634622078283279141.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-miki-bihon-binondo": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906190962/photo/e40fdabdf9a0473c833288bf470609e5_1634622076713350336.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-nido-soup-with-quail-eggs": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907157755/photo/65e2f94fbe9144c5a0debd111dc13954_1634622078871674154.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-cream-corn-crab-soup": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907426967/photo/42e3ec29b2ea49c38f0e6bd6e7af6fd3_1634622078511309916.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-crispy-seafood-canton": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092909220246157/photo/menueditor_item_77dd80aadd2a42b18fecc96005b10bf8_1790673605306481126.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-salted-egg-chicken-chops": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092909155534921/photo/menueditor_item_d55d34bc8fc041fcaca53576dfc35b09_1790673256736903770.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-x-o-fried-rice": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092909134452337/photo/menueditor_item_443f62e3e1e449688d93b9f71e4f772b_1790673106956198331.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-golden-shrimp-relleno": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092909194660367/photo/menueditor_item_eeda5da4053c4d6788b7c30fc3ce19ec_1790673515657652639.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-honey-glazed-spareribs": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092909182220985/photo/menueditor_item_4e6ca8c4a4ca44f1a527662881f4b567_1790673399071602414.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-buttered-chicken": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906252920/photo/8ce1f41ebcf9491baa61bb7977629e22_1634622069137706125.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-general-s-garlic-chicken": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20220111061445022026/photo/menueditor_item_08a10fd0cf4e4359a0409331134aa2fb_1730175950513784335.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-beef-in-mushroom-gravy": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907016879/photo/e13cac777e5b4b1cbf789088636e6ffd_1634622070703065510.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-crunchy-beef-strips": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2023100603062874430/photo/menueditor_item_c2780cd523a94ff081d4a435f8b83890_1696561572085943362.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-beef-with-broccoli": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907499417/photo/4f5f76594e6248ec809ee03d80e0899a_1634633602451652923.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-classic-beef-stew": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2023100603081817617/photo/menueditor_item_9394b6c2fd0a4ee8921bb9b29da1cdba_1696561647377579761.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-special-kikiam": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210805154728098549/photo/cae1c3f2194243e1a3a7838706d3de74_1670921346973982368.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-braised-pork-belly": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2023100603071765032/photo/menueditor_item_808add3fea1d4d5098ff3bfed82e9681_1696561615819509421.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-fried-pork-and-shrimp-dumplings": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906317063/photo/b3cf14e6389047638fa832272ab108cd_1634622071896974592.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-lechon-macau": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907056418/photo/3af5ec1654e6417abd21d6a16e5487bc_1634622071676810443.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-pata-tim-special": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135905029538/photo/264102957c584c0e849b56009d4009be_1634622072305352127.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-salt-pepper-spareribs": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906516345/photo/e181fb80eb7b4153beb99eae57c29921_1634622071330234629.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-savory-shanghai-rolls": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135905088156/photo/71e302564c9f460f85183fcf3729db6d_1634622071153129141.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-sweet-sour-pork": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906124330/photo/0a53fd2965cd49fd84c4b0b259acf48d_1634622071496632384.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-spicy-shrimp-in-chili-garlic-sauce": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135908014672/photo/547287bed7aa41aa82b57067f8eaee2b_1634622073043518715.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-creamy-mushroom-fish-fillet": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135905034057/photo/70d60903c122408b99f521538612ac8d_1634622072677033223.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-fish-fillet-tofu-chili-garlic": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906020560/photo/05ff8fa689d448b4aae53b3e61e83187_1634622073805769562.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-fish-fillet-tofu-in-tausi-sauce": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907036174/photo/aea043acd86047d69c4e7808c572833b_1634622072499510011.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-salt-pepper-squid": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907569949/photo/e58fef41b4244ab7a198059950a872e4_1634622072859612664.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-mixed-seafood-with-broccoli": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906414710/photo/d7330b7f15cf4bfabbed1f09c3e3292b_1634622073435846801.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-spicy-seafood": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2023100603084829337/photo/menueditor_item_4b6f0fd57c8c459188776c83e66ec21e_1696561712201615395.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-spicy-squid": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906373668/photo/9c9dd8e77c0c4df59f910ec765ac7aa3_1634622074241304020.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-sweet-sour-fish-fillet": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135908159551/photo/517b95b246694947af0c781e57c47aaa_1634622073613614266.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-wawi-s-crab-foo-yong": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906012761/photo/b4f4e3e5bade42b38797b5b6de4c64f8_1634622073249396550.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-white-fish-fillet-with-ginger-sauce": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025103123315128086/photo/menueditor_item_1f0760750a8c4a0c8d496bb5c4cf6631_1761953494645331923.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-steamed-rice": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906109856/photo/9d32ae94b1a748c8a28a785450459de3_1634622075534848340.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-chami": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907188119/photo/0b4520f0938d4bd1b8923ab7c54cdd4a_1634622077177356772.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-savory-classic-lomi-soup": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907367219/photo/deab8104f5324877bee03f743633e2ae_1634622076969639377.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-pancit-bihon-guisado": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907209611/photo/021ef0799b4045d586e7e85b9b2c9250_1634622076532107275.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-seafood-mushroom-stir-fry-noodles": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20220111061445034777/photo/menueditor_item_fa0eaf1677ed441793b2c50dc164ef59_1730175988915231031.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-imperial-beef-fried-rice": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025103123331824476/photo/menueditor_item_eaea5d041f434efab3d9f617e5e89969_1761953560795559929.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-savory-fried-rice": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135905059011/photo/bd408f046d8940b3bcca260da0be62d6_1634622075693656924.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-seafood-fried-rice": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906080371/photo/2e5e211cab1c4a88a077b994bf77055d_1634622076130026154.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-yang-chow-fried-rice": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907138531/photo/5c631a5c77454273a141b3cf03911f6e_1634622075923390984.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-beef-and-wanton-mami": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907246339/photo/c5eae68e6dc0433db30fc3b35d43d76e_1634622077844975944.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-beef-mami": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135908094381/photo/0e388969ca5c4d858e919762673cc1f1_1634622077423764234.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-wanton-mami": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907464097/photo/596e1d4f65b64f3cb5ae704e1d0e64f8_1634622077619523788.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-seafood-treasure-soup": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20220111061445014174/photo/menueditor_item_0582ca1017184cf5a9bd58d70dd2c176_1730176025333601554.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-spinach-seafood-soup": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906498109/photo/9a2dc068f3ee4afc8e291ea38fc66855_1634622078055840901.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-wanton-soup": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135905040299/photo/81d1689e028a4539b72c96f964f2154d_1634622078705634326.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-chopsuey": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907408343/photo/1b8461361a76481987e9260a3c0e348b_1634622074442176361.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-four-season-green-beans": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907114069/photo/092bb16ac94942719de4b9d1bcbb3e97_1634622075094016132.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-garlic-spinach": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE202108081358161697930/photo/menueditor_item_7a6108f6b7774e019f22b9bfd19c8af7_1730336348874473363.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-lo-han-chai": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907535821/photo/ab96939a7b444d568aaf1e74c77ca4f5_1634622074675989328.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-seaweed-tofu-bites": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025103123323288687/photo/menueditor_item_a220f72b732747f0b5aa3f998da203ac_1761953521103595073.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-small-party-noodles-miki-bihon": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026093001185153056/photo/menueditor_item_cf7ec526f0a3427d9988ad486c2bad8e_1790731089593958318.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-big-party-noodles-miki-bihon": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026093001260705334/photo/menueditor_item_d0d475aeb2884f3f8ab13ca97703c9ea_1790731532533435493.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-box-chopsuey": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906274550/photo/05fd18ad6dde4cefbdea6ef15cd2a74e_1634622082748352214.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-box-broccoli-in-oyster-sauce": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135908039071/photo/7f6ad5fd5c734e43af89d17786914323_1634622083158187131.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-box-creamy-mushroom-fish-fillet": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907623952/photo/af8a65cca3b84bf7b296d4dda7f03d25_1634622081940094134.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-box-fish-fillet-tofu-chili-garlic": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907179700/photo/6f4b68a806564bfcae32bb2db14a4bc3_1634622082133656180.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-box-fish-fillet-tofu-in-tausi-sauce": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906472353/photo/af2b48e15ccd4d0ba3e09bb1bf1eda6b_1634622081715591542.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-box-four-season-green-beans": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906215459/photo/6bc3075226924a1299b1be0895213456_1634622082979083483.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-box-fried-pork-shrimp-dumplings": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907265838/photo/0d0adf54333245cbaf1ccbe71b52fc6d_1634622081485091361.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-box-savory-shanghai-rolls": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906041632/photo/d39ea890d4804c0c8bb19130683ae45c_1634622080816776322.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-box-salt-pepper-spareribs": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907099481/photo/5347de7091e64c5faa143eadfe149a09_1634622081042859938.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-box-salt-pepper-squid": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906437861/photo/ed28cca718944c34b637b6c65f18a58e_1634622082566928573.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-box-sweet-sour-fish-fillet": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906357762/photo/7ae469d50ead4ab0bc8b9460d66e6f06_1634622082361527218.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-box-sweet-sour-pork": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135908077816/photo/e2545d21f17f468a8f91bcdd1f58355d_1634622081283391206.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-chopsuey": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE202212220716031118048/photo/e7b205798aa7478ba87fbaec14ba83d8_1671693363928414213.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-yang-chow-fried-rice": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20221222071601229183/photo/e9d275aacfa2463ea1bedfbdf23f7c01_1671693361989617409.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-buttered-chicken": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20221222071612392255/photo/b13658cf505045738a11b4e93ab65100_1671693372324257470.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-creamy-mushroom-fish-fillet": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE202212220716051148123/photo/3abc34ecab4d4cd0a31bd9010af406e5_1671693365874675166.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-fish-fillet-tofu-chili-garlic": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20221222071608999852/photo/c0bc4af5a5ec4e68b1a4a7af6d46f8ca_1671693368675880144.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-fish-fillet-tofu-in-tausi-sauce": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE202212220716071059609/photo/b67d60e818754e6ea000a7daabb2552e_1671693367915786653.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-four-season-green-beans": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20221222071602992459/photo/83d800706ae64df08db281c39ece3724_1671693362978258419.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-fried-pork-shrimp-dumplings": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20221222071610602596/photo/424aee3d7ddb4abbb7d7b5240998a97f_1671693370479097119.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-general-s-garlic-chicken": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20221222071613405206/photo/1fdf2fc6229f4ecd8b5351396640818e_1671693373267175545.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-savory-shanghai-rolls": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20221222071611539581/photo/e7da2c401a8f4b2da87fd70ce6dbcdda_1671693371433077860.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-salt-pepper-spareribs": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20221222071609634861/photo/036bc0e0409546b3bc7f499772c50f43_1671693369675042785.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-salt-pepper-squid": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20221222071605099881/photo/e000a9a2bafb418a80493f60bd24e086_1671693365073997116.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-party-tray-sweet-sour-fish-fillet": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE202212220716061108935/photo/8d11a10bb7e942c397d2193746cd4da5_1671693366995610794.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-iced-coffee-jelly": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20220713040551010059/photo/87ac0895c7ea493da8fc5af19aadf6aa_1657685147632971236.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-mango-fruit-tea": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20220713040734014965/photo/7f4d25756a8f441aaded2d1b6d38265b_1657685181175845828.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-peach-fruit-tea": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2023052400502650145/photo/menueditor_item_ff987520fb864cbfb9b343962629db1e_1684889423100141842.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-strawberry-fruit-tea": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2023052400492220184/photo/menueditor_item_39e7db29b3304d2a987faea66ab0c75a_1684889358985601825.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-strawberry-silk-cream": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092910130535821/photo/menueditor_item_62fb902892aa4c53bf365b6ff119d38d_1790676734566113815.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-mango-sago-supreme": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092910105270280/photo/menueditor_item_b0e178f56d204595a6efb4bf2754c745_1790676612711952840.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-coconut-coffee-jelly": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092910114015231/photo/menueditor_item_fea19f5826934d9e85159e8dea90748e_1790676662786525441.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-fried-banana": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135908194094/photo/ced0f04359a5436cb2cb73ecdb834cd2_1634622084193349102.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-espresso-silk-cream": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092910135342550/photo/menueditor_item_32a70537f4044cb1b509b8eea16e871b_1790676796620038131.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-small-tub-mango-sago-supreme": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092910173063276/photo/menueditor_item_36edf3732327425f9f2bb422909dae87_1790677018638546344.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-large-tub-mango-sago-supreme": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092910193758275/photo/menueditor_item_812ea6e9ef9f4c878ed7c1fba187f3f0_1790677107857798134.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-small-tub-coconut-coffee-jelly": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092910181451404/photo/menueditor_item_0ec554d41a814865ada2cef37a0552fc_1790677063708349461.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-large-tub-coconut-coffee-jelly": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026092910203816270/photo/menueditor_item_f97749a7788144caac9024c64c76e868_1790677208197137506.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-savory-blend-iced-tea": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20260929090620047681/photo/menueditor_item_0720db65b58f4bbdbce9e0298e558022_1790676418569932957.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-savory-tropical-cooler": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20260929090620274451/photo/menueditor_item_bd351cb74a5e4d3da413f7815a6db9e6_1790676443987210262.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-combo-a": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907603424/photo/394a4a3c0c784a4fb392c2dcf7127693_1634622069341180958.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-combo-b1": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907380944/photo/a26bdbe7b9de4c5c977db7e103083cc2_1634622069572522879.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-combo-b2": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907286062/photo/814ff5d21b6b470a84c475a01fa20fd5_1634622069879010029.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-combo-b3": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135905063724/photo/9d56dfb63f2c4f1e8ed2317a52d619db_1634622070063834145.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-combo-b4": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907077043/photo/bcafb26b10da4e7fb3595e9160d9971e_1634622070237376255.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-cl-1": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024103101032236743/photo/menueditor_item_881cf4439c8941dc9c81d7ca12f2fa7c_1730336523921629184.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-cl-3": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024103101081929622/photo/menueditor_item_97baeccb1e544cbabba8f59411b68976_1730336804368749989.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-cl-4": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024103101100075538/photo/menueditor_item_1a761901c7864f04bd052751c333a8b4_1730336915800890761.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-bl-1": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2023100603090729660/photo/menueditor_item_96b9f2d33147408aaec9fae05abff1a2_1696561738774466373.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-bl-2": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2023100603094845443/photo/menueditor_item_d08abc51ff1c4f458892934033a7f248_1696561776240868054.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-regular-salo-salo-bilao": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135906144720/photo/04ed6fff69bc487fa589f28c45349599_1634622080349361434.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
+    },
+    "classic-savory-sm-city-lipa-large-salo-salo-bilao": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20210808135907442692/photo/7d1de5517b4246449a841ecf2b12fc61_1634622080554993642.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/classic-savory-sm-city-lipa-delivery/2-C2KFUF3GV7EXGX",
+      "checkedOn": "2026-12-31"
     }
   }
 }
